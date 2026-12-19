@@ -21,39 +21,39 @@
 //
 //
 //
-//
 // (Ryan 2026-12-07) the Safe Haven titles (2-4 Moderator / Designer / Champion, 86 Duelist, 97-111 Hauntmaster ... Olympian)
 // were taken out: only our own titles stay. Each removed line became a // line, so the line count is the same.
+// (Ryan 2026-12-16) only Castle Lord, Star Collector, Explorer, Moonwalker and Mars Pioneer stay; the others became // lines.
 112,pic,Castle Lord
-113,pic,Angler
-114,pic,Master Angler
-115,pic,Treasure Hunter
-116,pic,Siege Breaker
-117,pic,Palace Conqueror
-118,pic,Arena Champion
-119,pic,Pet Whisperer
-120,pic,Reborn
-121,pic,Legend
-122,pic,Dragon Slayer
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 123,pic,Star Collector
-124,pic,Tycoon
-125,pic,Master Crafter
+//
+//
 126,pic,Explorer
 127,pic,Moonwalker
 128,pic,Mars Pioneer
-129,pic,Guild Master
-130,pic,Veteran
-131,pic,Lucky Star
-132,pic,Grand Alchemist
-//
-//
-//
-//
-//
-//
-//
-//
-//
+129,pic,Grandmaster
+130,pic,Golden Emperor
+131,pic,Bloodhound
+132,pic,Alchemist
+133,pic,Alchemist II
+134,pic,Artisan
+135,pic,Tower Titan
+136,pic,Master of the Deep
+137,pic,Leviathan Slayer
+138,pic,Mythic Forager
+139,pic,Apex Adventurer
+140,pic,AyePal
+141,pic,GM
 //
 //
 //

@@ -1,0 +1,7 @@
+{
+ "format": 1,
+ "npcs": {
+  "52001": {"1": "3c3c3c", "3": "d41c1c", "5": {"default": "3a3a3a", "red": "d01c1c", "orange": "d01c1c", "pink": "d01c1c"}, "11": "d41c1c", "eyes": "e02020"},
+  "52002": {"1": "3c3c3c", "3": "d41c1c", "4": {"default": "3a3a3a", "green": "e0e0e0", "cyan": "e0e0e0", "red": "d01c1c", "orange": "d01c1c", "pink": "d01c1c", "yellow": "d01c1c"}, "11": "d41c1c", "eyes": "e02020"}
+ }
+}
