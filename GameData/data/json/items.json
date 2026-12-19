@@ -484577,6 +484577,72 @@
    "width": 1,
    "height": 1,
    "record": 7342
+  },
+  "34540": {
+   "id": 34540,
+   "name": "StatReset Pill",
+   "type": 25,
+   "icon": 61378,
+   "large_icon": 1000,
+   "equip_images": [
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "stat_types": [
+    0,
+    0
+   ],
+   "stat_values": [
+    0,
+    0
+   ],
+   "rank": 1,
+   "slot": 8,
+   "palette_codes": [
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444
+   ],
+   "effect": 0,
+   "b112": 0,
+   "level": 0,
+   "use_kind": 167,
+   "buy_price": 10,
+   "sell_price": 1,
+   "equip_kind": 0,
+   "flags": 12,
+   "set_id": 0,
+   "equip_skill": 0,
+   "compound": 0,
+   "compound_adds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "description": "Stat Reset Pill. Double-click to reset your stats: every point you put into STR, CON, INT, WIS and AGI comes back to spend again. One pill per reset. Cannot be used in battle. Can be traded.",
+   "pet_for_food": 0,
+   "uses": 0,
+   "hours": 0,
+   "w425": 0,
+   "width": 1,
+   "height": 1,
+   "record": 7343
   }
  }
 }
