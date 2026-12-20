@@ -60123,7 +60123,7 @@
    "decimal2": 1.0,
    "unknown_byte3": 0,
    "attack": 10,
-   "turns": 2,
+   "turns": 3,
    "effect": 73,
    "has_prereq": 0,
    "prereq": 0,
@@ -60134,7 +60134,7 @@
     0,
     0
    ],
-   "description": "Self: x2 ATK & SPD for 2 turns",
+   "description": "Self: x2 ATK & SPD for 3 turns",
    "table_order": 1,
    "target": 3,
    "image_small": 15024,

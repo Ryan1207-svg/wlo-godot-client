@@ -484643,6 +484643,138 @@
    "width": 1,
    "height": 1,
    "record": 7343
+  },
+  "34541": {
+   "id": 34541,
+   "name": "StarterClothes",
+   "type": 25,
+   "icon": 3396,
+   "large_icon": 33961,
+   "equip_images": [
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "stat_types": [
+    0,
+    0
+   ],
+   "stat_values": [
+    0,
+    0
+   ],
+   "rank": 1,
+   "slot": 8,
+   "palette_codes": [
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444
+   ],
+   "effect": 0,
+   "b112": 0,
+   "level": 0,
+   "use_kind": 167,
+   "buy_price": 10,
+   "sell_price": 1,
+   "equip_kind": 0,
+   "flags": 14,
+   "set_id": 0,
+   "equip_skill": 0,
+   "compound": 0,
+   "compound_adds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "description": "Starter Clothes Box. Open it to get your starter clothes back. Pieces you already have are skipped. Cannot be traded.",
+   "pet_for_food": 0,
+   "uses": 0,
+   "hours": 0,
+   "w425": 0,
+   "width": 1,
+   "height": 1,
+   "record": 7344
+  },
+  "34543": {
+   "id": 34543,
+   "name": "x3 Weapon Bag",
+   "type": 41,
+   "icon": 4052,
+   "large_icon": 1000,
+   "equip_images": [
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "stat_types": [
+    0,
+    0
+   ],
+   "stat_values": [
+    0,
+    0
+   ],
+   "rank": 1,
+   "slot": 8,
+   "palette_codes": [
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444
+   ],
+   "effect": 0,
+   "b112": 0,
+   "level": 0,
+   "use_kind": 167,
+   "buy_price": 10,
+   "sell_price": 1,
+   "equip_kind": 0,
+   "flags": 287,
+   "set_id": 0,
+   "equip_skill": 0,
+   "compound": 0,
+   "compound_adds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "description": "x3 Weapon Bag. A prize for round 30 of 30 Rounds. Double-click for one random reward, with a tiny chance of an x3 damage weapon from the Dungeon Mall. Cannot be traded.",
+   "pet_for_food": 0,
+   "uses": 0,
+   "hours": 0,
+   "w425": 0,
+   "width": 1,
+   "height": 1,
+   "record": 7345
   }
  }
 }

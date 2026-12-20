@@ -24290,7 +24290,7 @@
    "skills": [
     25436,
     25437,
-    25067
+    25059
    ],
    "items": [
     0,
@@ -401552,7 +401552,7 @@
    "id": 42558,
    "name": "Gold Chest",
    "type": 9,
-   "image": 1806,
+   "image": 1988,
    "image_small": 1000,
    "colors": [
     444444444,
@@ -401630,7 +401630,7 @@
    "id": 42559,
    "name": "Red Chest",
    "type": 9,
-   "image": 1018,
+   "image": 1988,
    "image_small": 1000,
    "colors": [
     852852852,
@@ -401808,7 +401808,7 @@
    "image_enlarge": 0,
    "element": 2,
    "skills": [
-    15160,
+    15157,
     11080,
     40000
    ],
