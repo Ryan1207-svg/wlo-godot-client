@@ -290331,7 +290331,7 @@
     0,
     0
    ],
-   "description": "Double-click for one random pet fruit: Banana Boat, Orchid Candy, Ice Snowflake, Saturn Nectar or any other pet food - or a 1% chance of the rare Dark Pet Food.",
+   "description": "Double-click for one random pet fruit: Banana Boat, Orchid Candy, Ice Snowflake, Saturn Nectar or any other pet food - or a rare chance of the Dark Pet Food.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -448995,7 +448995,7 @@
     0,
     0
    ],
-   "description": "Double-click to get a chance to win Alana Voucher, Alina Voucher, Colorful Bubble Bracelet, Nemo bracelet(0.15%)",
+   "description": "Double-click to get a chance to win Alana Voucher, Alina Voucher, Colorful Bubble Bracelet or a rare Nemo Bracelet.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -450975,7 +450975,7 @@
     0,
     0
    ],
-   "description": "Double-click for a 1.5% chance of a Snow Girl Card, or a Super HP / SP Potion, Purple Chest Key, Bamboo Dragonfly, Strong Scroll, Training Voucher or a forging scroll.",
+   "description": "Double-click for a rare chance of a Snow Girl Card, or a B.Refill Pack, Purple Chest Key, Bamboo Dragonfly, Strong Scroll, Alchemy Book, Training Voucher, Dark Chocolate, Silly Duck Hat or a forging scroll.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -451173,7 +451173,7 @@
     0,
     0
    ],
-   "description": "Double-click for a 12% chance of a random effect bracelet, or a Super HP / SP Potion, Purple Chest Key, Bamboo Dragonfly, Strong Scroll or Training Voucher.",
+   "description": "Double-click for a chance of a random effect bracelet, or a Super HP / SP Potion, Purple Chest Key, Bamboo Dragonfly, Strong Scroll or Training Voucher.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -482919,7 +482919,7 @@
     0,
     0
    ],
-   "description": "Double-click for one random dark prize: dark wings, ears, headset or suit, Death Diamond, Chaos Crystals, Potential Pills, Forgotten / Reroll / Pet Lethe scrolls, EXP potions and more - or a 0.001% chance of a Kitsuzn Voucher.",
+   "description": "Double-click for one random dark prize: dark wings, ears, headset or suit, Death Diamond, Chaos Crystals, Potential Pills, Forgotten / Reroll / Pet Lethe scrolls, EXP potions and more - or a very rare chance of a Kitsuzn Voucher.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -483051,7 +483051,7 @@
     0,
     0
    ],
-   "description": "Double-click for a 1.5% chance of a White Armored Bear Voucher, or a Super HP / SP Potion, Purple Chest Key, Bamboo Dragonfly, Strong Scroll, Training Voucher or a forging scroll.",
+   "description": "Double-click for a rare chance of a White Armored Bear Voucher, or a Super HP / SP Potion, Purple Chest Key, Bamboo Dragonfly, Strong Scroll, Training Voucher or a forging scroll.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 0,
@@ -483117,7 +483117,7 @@
     0,
     0
    ],
-   "description": "A lucky charm. Double-click: for 2 hours your chance of Item Mall points on Training Island is doubled (1% -> 2%). Using another adds 2 hours. Cannot be traded.",
+   "description": "A lucky charm. Double-click: for 2 hours your chance of Item Mall points on Training Island is doubled. Using another adds 2 hours. Cannot be traded.",
    "pet_for_food": 0,
    "uses": 0,
    "hours": 2,
@@ -484775,6 +484775,74 @@
    "width": 1,
    "height": 1,
    "record": 7345
+  },
+  "63208": {
+   "id": 63208,
+   "name": "aqua trident",
+   "type": 3,
+   "icon": 50002,
+   "large_icon": 1000,
+   "equip_images": [
+    60002,
+    60002,
+    60002,
+    60002
+   ],
+   "stat_types": [
+    214,
+    207,
+    220
+   ],
+   "stat_values": [
+    90,
+    580,
+    50
+   ],
+   "rank": 2,
+   "slot": 3,
+   "palette_codes": [
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444,
+    444444444
+   ],
+   "effect": 0,
+   "b112": 0,
+   "level": 200,
+   "use_kind": 147,
+   "buy_price": 30,
+   "sell_price": 2,
+   "equip_kind": 0,
+   "flags": 1036,
+   "set_id": 0,
+   "equip_skill": 0,
+   "compound": 17,
+   "compound_adds": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "description": "A trident of the deep sea. Critical chance +50%. Critical damage +100% (Damage x 3). Counter +50% (hits back when hit by a melee attack)",
+   "pet_for_food": 0,
+   "uses": 0,
+   "hours": 0,
+   "w425": 0,
+   "width": 1,
+   "height": 1,
+   "record": 7346
   }
  }
 }
