@@ -1,0 +1,3841 @@
+{
+"format": 1,
+"note": "Classic Server: original equipment stats/prices (server Data/item_classic.txt). Applied by assets.gd set_classic_items.",
+"rows": {
+"22189": {
+"stat_types": [
+210,
+214
+],
+"stat_values": [
+16,
+16
+],
+"buy_price": 1524,
+"sell_price": 32,
+"level": 64
+},
+"24199": {
+"stat_types": [
+215,
+216
+],
+"stat_values": [
+30,
+8
+],
+"buy_price": 1950,
+"sell_price": 38,
+"level": 76
+},
+"25157": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+50,
+0
+],
+"buy_price": 284,
+"sell_price": 26,
+"level": 0
+},
+"25162": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+125,
+0
+],
+"buy_price": 1064,
+"sell_price": 41,
+"level": 0
+},
+"25176": {
+"stat_types": [
+210,
+207
+],
+"stat_values": [
+75,
+400
+],
+"buy_price": 944,
+"sell_price": 39,
+"level": 0
+},
+"25180": {
+"stat_types": [
+214,
+207
+],
+"stat_values": [
+75,
+400
+],
+"buy_price": 944,
+"sell_price": 39,
+"level": 0
+},
+"25190": {
+"stat_types": [
+214,
+208
+],
+"stat_values": [
+75,
+400
+],
+"buy_price": 944,
+"sell_price": 39,
+"level": 0
+},
+"25233": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25234": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25235": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25236": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25237": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25238": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25239": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25240": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25241": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25242": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25243": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25244": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25245": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25246": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25247": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25248": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25249": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25250": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25251": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25252": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25253": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25254": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25255": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25256": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25257": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25258": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25259": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25260": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25261": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25262": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25263": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25264": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25265": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25266": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25267": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25268": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25269": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25270": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25271": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25272": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25273": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25274": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25275": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25276": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25277": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25278": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25279": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25280": {
+"stat_types": [
+210,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25283": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25284": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25285": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25286": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25287": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25288": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25289": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25290": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25291": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25292": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25293": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25294": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25295": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25296": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25297": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25298": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25299": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25300": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25301": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25302": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25303": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25304": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25305": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25306": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25307": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25308": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25309": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25310": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25311": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25312": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25313": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25314": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25315": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25316": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25317": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25318": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25319": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25320": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25321": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25322": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25323": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25324": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25325": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25326": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25327": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25328": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25329": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25330": {
+"stat_types": [
+211,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25333": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25334": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25335": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25336": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25337": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25338": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25339": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25340": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25341": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25342": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25343": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25344": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25345": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25346": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25347": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25348": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25349": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25350": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25351": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25352": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25353": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25354": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25355": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25356": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25357": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25358": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25359": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25360": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25361": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25362": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25363": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25364": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25365": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25366": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25367": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25368": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25369": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25370": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25371": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25372": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25373": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25374": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25375": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25376": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25377": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25378": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25379": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25380": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25383": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25384": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25385": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25386": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25387": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25388": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25389": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25390": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25391": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25392": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25393": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25394": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25395": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25396": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25397": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25398": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25399": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25400": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25401": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25402": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25403": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25404": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25405": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25406": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25407": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25408": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25409": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25410": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25411": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25412": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25413": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25414": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25415": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25416": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25417": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25418": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25419": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25420": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25421": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25422": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25423": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25424": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25425": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25426": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25427": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25428": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25429": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25430": {
+"stat_types": [
+215,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25433": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25434": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25435": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25436": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25437": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25438": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25439": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25440": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25441": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25442": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25443": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25444": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25445": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25446": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25447": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25448": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25449": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25450": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25451": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25452": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25453": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25454": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25455": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25456": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25457": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25458": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25459": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25460": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25461": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25462": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25463": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25464": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25465": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25466": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25467": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25468": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25469": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25470": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25471": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25472": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25473": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25474": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25475": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25476": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25477": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25478": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25479": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25480": {
+"stat_types": [
+216,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25483": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+11,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25484": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+12,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25485": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+13,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25486": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25487": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+14,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25488": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+15,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25489": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+16,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25490": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+17,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25491": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+18,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25492": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+20,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25493": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+21,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25494": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+22,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25495": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+23,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25496": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+24,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25497": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+26,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25498": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+27,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25499": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+28,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25500": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+30,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25501": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+31,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25502": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+32,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25503": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+34,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25504": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+35,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25505": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+37,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25506": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+38,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25507": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+40,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25508": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+41,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25509": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+43,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25510": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+45,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25511": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+46,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25512": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+48,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25513": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+49,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25514": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+51,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25515": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+53,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25516": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+54,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25517": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+56,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25518": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+58,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25519": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+60,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25520": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+61,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25521": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+63,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25522": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+65,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25523": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+67,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25524": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+69,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25525": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+70,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25526": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+72,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25527": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+74,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25528": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+76,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25529": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+78,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+},
+"25530": {
+"stat_types": [
+214,
+0
+],
+"stat_values": [
+80,
+0
+],
+"buy_price": 10,
+"sell_price": 0,
+"level": 0
+}
+}
+}
