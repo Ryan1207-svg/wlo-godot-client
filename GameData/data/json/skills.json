@@ -60171,6 +60171,132 @@
     0
    ],
    "record": 954
+  },
+  "40001": {
+   "id": 40001,
+   "name": "Cloud Burst",
+   "type": 4,
+   "sp": 75,
+   "element": 4,
+   "range": 1,
+   "effect_layer": 2,
+   "unknown_byte1": 8,
+   "unknown_byte2": 1,
+   "decimal1": 19.6,
+   "decimal2": 0.6,
+   "unknown_byte3": 0,
+   "attack": 111,
+   "turns": 0,
+   "effect": 0,
+   "has_prereq": 0,
+   "prereq": 0,
+   "unknown_words1_5": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "description": "A high speed attack on target",
+   "table_order": 265,
+   "target": 0,
+   "image_small": 13055,
+   "unknown_word6": 0,
+   "unknown_byte7": 0,
+   "max_grade": 8,
+   "additional_effect": 0,
+   "unknown_word7": 0,
+   "patterns": [
+    1,
+    2,
+    3,
+    3
+   ],
+   "injury": 0,
+   "unknown_bytes8_11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice": 345,
+   "unknown_words8_11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords1_5": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 955
+  },
+  "40003": {
+   "id": 40003,
+   "name": "Moss Slash",
+   "type": 4,
+   "sp": 70,
+   "element": 4,
+   "range": 1,
+   "effect_layer": 1,
+   "unknown_byte1": 8,
+   "unknown_byte2": 1,
+   "decimal1": 16.4,
+   "decimal2": 0.72,
+   "unknown_byte3": 0,
+   "attack": 124,
+   "turns": 0,
+   "effect": 0,
+   "has_prereq": 0,
+   "prereq": 15144,
+   "unknown_words1_5": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "description": "Emerges from hell to defeat",
+   "table_order": 266,
+   "target": 0,
+   "image_small": 14019,
+   "unknown_word6": 0,
+   "unknown_byte7": 0,
+   "max_grade": 18,
+   "additional_effect": 0,
+   "unknown_word7": 0,
+   "patterns": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "injury": 0,
+   "unknown_bytes8_11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice": 34,
+   "unknown_words8_11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords1_5": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 956
   }
  }
 }

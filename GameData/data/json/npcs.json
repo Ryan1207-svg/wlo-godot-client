@@ -39889,7 +39889,7 @@
    "element": 1,
    "skills": [
     11055,
-    15071,
+    25240,
     0
    ],
    "items": [
@@ -242923,7 +242923,7 @@
    "element": 1,
    "skills": [
     11055,
-    15071,
+    25240,
     15070
    ],
    "items": [
@@ -255247,7 +255247,7 @@
    "element": 1,
    "skills": [
     11055,
-    15071,
+    25240,
     0
    ],
    "items": [
@@ -258679,7 +258679,7 @@
    "element": 1,
    "skills": [
     11055,
-    15071,
+    25240,
     15070
    ],
    "items": [
@@ -401937,6 +401937,318 @@
     0
    ],
    "record": 5152
+  },
+  "42562": {
+   "id": 42562,
+   "name": "Island Guide",
+   "type": 4,
+   "image": 1131,
+   "image_small": 7094,
+   "colors": [
+    444333444,
+    169456444,
+    444444444,
+    444444444
+   ],
+   "catchable": 1,
+   "unknown_byte2": 0,
+   "unknown_byte3": 0,
+   "level": 50,
+   "hp": 539,
+   "sp": 307,
+   "str": 45,
+   "con": 46,
+   "int": 21,
+   "wis": 20,
+   "agi": 18,
+   "image_enlarge": 0,
+   "element": 2,
+   "skills": [
+    0,
+    0,
+    0
+   ],
+   "items": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_byte5": 0,
+   "unknown_words14_17": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "general_attack1": 2,
+   "unknown_word18": 0,
+   "general_attack2": 0,
+   "unknown_byte8": 0,
+   "talk_image": 8038,
+   "unknown_word20": 76,
+   "unknown_word21": 0,
+   "spd": 0,
+   "general_attack3": 0,
+   "unknown_byte9": 0,
+   "transferable": 0,
+   "pk_npc": 0,
+   "unknown_word24": 0,
+   "unknown_byte12": 0,
+   "quest_id": 0,
+   "human_npc": 1,
+   "unknown_byte15": 0,
+   "hp_times2": 0,
+   "unknown_word25": 0,
+   "tradeable": 0,
+   "unknown_words27_29": [
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords2_6": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 5153
+  },
+  "42563": {
+   "id": 42563,
+   "name": "VIP Host",
+   "type": 4,
+   "image": 1077,
+   "image_small": 7077,
+   "colors": [
+    444444444,
+    444562039,
+    24016352,
+    444444444
+   ],
+   "catchable": 1,
+   "unknown_byte2": 4,
+   "unknown_byte3": 0,
+   "level": 85,
+   "hp": 593,
+   "sp": 985,
+   "str": 57,
+   "con": 32,
+   "int": 69,
+   "wis": 63,
+   "agi": 34,
+   "image_enlarge": 0,
+   "element": 2,
+   "skills": [
+    0,
+    0,
+    0
+   ],
+   "items": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_byte5": 0,
+   "unknown_words14_17": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "general_attack1": 2,
+   "unknown_word18": 0,
+   "general_attack2": 0,
+   "unknown_byte8": 0,
+   "talk_image": 8056,
+   "unknown_word20": 0,
+   "unknown_word21": 0,
+   "spd": 0,
+   "general_attack3": 0,
+   "unknown_byte9": 0,
+   "transferable": 0,
+   "pk_npc": 1,
+   "unknown_word24": 0,
+   "unknown_byte12": 30,
+   "quest_id": 0,
+   "human_npc": 1,
+   "unknown_byte15": 0,
+   "hp_times2": 0,
+   "unknown_word25": 0,
+   "tradeable": 0,
+   "unknown_words27_29": [
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords2_6": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 5154
+  },
+  "42564": {
+   "id": 42564,
+   "name": "Market Trader",
+   "type": 4,
+   "image": 1057,
+   "image_small": 7043,
+   "colors": [
+    444444444,
+    654424610,
+    444444444,
+    444444444
+   ],
+   "catchable": 1,
+   "unknown_byte2": 3,
+   "unknown_byte3": 0,
+   "level": 156,
+   "hp": 2185,
+   "sp": 1391,
+   "str": 106,
+   "con": 107,
+   "int": 78,
+   "wis": 74,
+   "agi": 103,
+   "image_enlarge": 0,
+   "element": 1,
+   "skills": [
+    0,
+    0,
+    0
+   ],
+   "items": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_byte5": 0,
+   "unknown_words14_17": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "general_attack1": 0,
+   "unknown_word18": 0,
+   "general_attack2": 0,
+   "unknown_byte8": 0,
+   "talk_image": 8071,
+   "unknown_word20": 0,
+   "unknown_word21": 0,
+   "spd": 0,
+   "general_attack3": 0,
+   "unknown_byte9": 0,
+   "transferable": 0,
+   "pk_npc": 0,
+   "unknown_word24": 0,
+   "unknown_byte12": 0,
+   "quest_id": 0,
+   "human_npc": 1,
+   "unknown_byte15": 0,
+   "hp_times2": 0,
+   "unknown_word25": 0,
+   "tradeable": 0,
+   "unknown_words27_29": [
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords2_6": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 5155
+  },
+  "42565": {
+   "id": 42565,
+   "name": "Capitol Guide",
+   "type": 4,
+   "image": 1131,
+   "image_small": 7094,
+   "colors": [
+    444001444,
+    144444444,
+    444444444,
+    444444444
+   ],
+   "catchable": 1,
+   "unknown_byte2": 0,
+   "unknown_byte3": 0,
+   "level": 48,
+   "hp": 268,
+   "sp": 522,
+   "str": 29,
+   "con": 19,
+   "int": 35,
+   "wis": 38,
+   "agi": 23,
+   "image_enlarge": 0,
+   "element": 3,
+   "skills": [
+    0,
+    0,
+    0
+   ],
+   "items": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "unknown_byte5": 0,
+   "unknown_words14_17": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "general_attack1": 2,
+   "unknown_word18": 0,
+   "general_attack2": 0,
+   "unknown_byte8": 0,
+   "talk_image": 8038,
+   "unknown_word20": 0,
+   "unknown_word21": 0,
+   "spd": 0,
+   "general_attack3": 0,
+   "unknown_byte9": 0,
+   "transferable": 0,
+   "pk_npc": 0,
+   "unknown_word24": 0,
+   "unknown_byte12": 0,
+   "quest_id": 0,
+   "human_npc": 1,
+   "unknown_byte15": 0,
+   "hp_times2": 0,
+   "unknown_word25": 0,
+   "tradeable": 0,
+   "unknown_words27_29": [
+    0,
+    0,
+    0
+   ],
+   "unknown_dwords2_6": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "record": 5156
   }
  }
 }

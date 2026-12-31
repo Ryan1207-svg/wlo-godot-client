@@ -69740,7 +69740,7 @@
      "raw_facing": 4,
      "depth_offset": 0,
      "events": [
-      32
+      33
      ],
      "initial_flags": 5,
      "walk_mode": 1,
@@ -69907,7 +69907,7 @@
      "raw_facing": 4,
      "depth_offset": 0,
      "events": [
-      33
+      34
      ],
      "initial_flags": 5,
      "walk_mode": 1,
@@ -69922,14 +69922,36 @@
      "npc_id": 18054,
      "name": "Game Machine",
      "pos": [
-      154,
-      660
+      838,
+      402
      ],
-     "facing": 5,
-     "raw_facing": 4,
+     "facing": 3,
+     "raw_facing": 6,
      "depth_offset": 0,
      "events": [
-      34
+      35
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    },
+    {
+     "click_id": 14,
+     "npc_id": 42563,
+     "name": "VIP Host",
+     "pos": [
+      1085,
+      540
+     ],
+     "facing": 3,
+     "raw_facing": 6,
+     "depth_offset": 0,
+     "events": [
+      36
      ],
      "initial_flags": 5,
      "walk_mode": 1,
@@ -69966,6 +69988,32 @@
       ]
      },
      "sign": 0
+    },
+    {
+     "click_id": 2,
+     "kind": 5,
+     "rect": [
+      960,
+      480,
+      80,
+      40
+     ],
+     "pos": [
+      1000,
+      500
+     ],
+     "visual": 2,
+     "events": [
+      32
+     ],
+     "destination": {
+      "map_id": 11094,
+      "pos": [
+       900,
+       560
+      ]
+     },
+     "sign": 0
     }
    ],
    "warps": {
@@ -69975,12 +70023,20 @@
       1171,
       211
      ]
+    },
+    "2": {
+     "map_id": 11094,
+     "pos": [
+      900,
+      560
+     ]
     }
    },
    "mines": [],
    "error": "",
    "touch_events": {
-    "6": true
+    "6": true,
+    "32": true
    }
   },
   "11095": {
@@ -324447,7 +324503,30 @@
   },
   "13290": {
    "scene_id": 13290,
-   "npcs": [],
+   "npcs": [
+    {
+     "click_id": 1,
+     "npc_id": 42562,
+     "name": "Guide",
+     "pos": [
+      2740,
+      1490
+     ],
+     "facing": 5,
+     "raw_facing": 4,
+     "depth_offset": 0,
+     "events": [
+      2
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    }
+   ],
    "portals": [
     {
      "click_id": 1,
@@ -494264,6 +494343,141 @@
     "37": true,
     "38": true,
     "46": true
+   }
+  },
+  "13062": {
+   "scene_id": 13062,
+   "npcs": [
+    {
+     "click_id": 1,
+     "npc_id": 42564,
+     "name": "Market Trader",
+     "pos": [
+      1064,
+      458
+     ],
+     "facing": 3,
+     "raw_facing": 6,
+     "depth_offset": 0,
+     "events": [
+      2
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    },
+    {
+     "click_id": 2,
+     "npc_id": 35616,
+     "name": "Herald",
+     "pos": [
+      700,
+      385
+     ],
+     "facing": 5,
+     "raw_facing": 4,
+     "depth_offset": 0,
+     "events": [
+      3
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    },
+    {
+     "click_id": 3,
+     "npc_id": 14180,
+     "name": "Miner",
+     "pos": [
+      560,
+      455
+     ],
+     "facing": 5,
+     "raw_facing": 4,
+     "depth_offset": 0,
+     "events": [
+      4
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    },
+    {
+     "click_id": 4,
+     "npc_id": 42565,
+     "name": "Capitol Guide",
+     "pos": [
+      430,
+      520
+     ],
+     "facing": 5,
+     "raw_facing": 4,
+     "depth_offset": 0,
+     "events": [
+      5
+     ],
+     "initial_flags": 5,
+     "walk_mode": 1,
+     "walk_end_mode": 1,
+     "walk_speed": 2,
+     "behavior": 10,
+     "walk_steps": [],
+     "sign": 0
+    }
+   ],
+   "portals": [
+    {
+     "click_id": 1,
+     "kind": 5,
+     "rect": [
+      340,
+      820,
+      60,
+      60
+     ],
+     "pos": [
+      370,
+      850
+     ],
+     "visual": 2,
+     "events": [
+      1
+     ],
+     "destination": {
+      "map_id": 11094,
+      "pos": [
+       900,
+       560
+      ]
+     },
+     "sign": 0
+    }
+   ],
+   "warps": {
+    "1": {
+     "map_id": 11094,
+     "pos": [
+      900,
+      560
+     ]
+    }
+   },
+   "mines": [],
+   "error": "",
+   "touch_events": {
+    "1": true
    }
   }
  }
